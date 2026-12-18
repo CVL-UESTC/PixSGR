@@ -1,4 +1,4 @@
-<h2 align="center">Advanced Pixel Diffusion Model with Guided Sparse Global Refinement</h2>
+<h2 align="center">Advanced Pixel Diffusion Model with Guided Sparse Global Refinement (ICLR 2027)</h2>
 
 <p align="center">
   Weiyi You &middot;
